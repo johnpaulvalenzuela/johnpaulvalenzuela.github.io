@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" sizes="16x16" href="pictures/favicon.jpg">
+  <title>About</title>
+</head>
+
+<body>
+
+  <header class="header">
+    <nav>
+      <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+        <a href="files/CV.pdf" download class="cv-btn">Download CV</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="textcon">
+    <h1 class="hightext center">ABOUT ME</h1>
+    <p class="center education">Hello! I'm John Paul N. Valenzuela, a 20-year-old second-year student with a strong interest in technology, coding, and creative problem-solving. I enjoy exploring new tools and projects that allow me to apply my skills in practical ways and continuously improve.
+      Outside of academics, I am a mobile gamer, which has helped me develop strategic thinking, teamwork, and analytical skills. I am also passionate about learning new technologies and digital creativity, always seeking opportunities to innovate and create.
+      I am motivated, adaptable, and eager to take on challenges that help me grow both personally and professionally. My goal is to contribute to meaningful projects and further develop my skills in the tech and digital fields.
+    </p>
+  </div>
+
+  <h1 class="hightext center">EDUCATION</h1>
+  <div class="textcons">
+
+    <div class="educations">
+      <img src="pictures/plv.jpg" class="logo">
+      <h3 class="center hightext">Pamantasan ng Lungsod ng Valenzuela</h3>
+      <p class="center">Bachelor of Science in Information Technology (BSIT)<br>
+        2024-Present <br>
+        (Currently 2nd Year College Student)
+      </p>
+    </div>
+
+    <div class="educations">
+      <img src="pictures/llc.jpg" class="logo">
+      <h3 class="center hightext">Lady of Lourdes Hospital and Colleges of Caybiga</h3>
+      <p class="center">
+        Science, Technology, Engineering, and Mathematics (STEM)<br>
+        2022-2024<br>
+        Caybiga, Valenzuela City, Metro Manila, Philippines
+      </p>
+    </div>
+
+    <div class="educations">
+      <img src="pictures/hs.jpg" class="logo">
+      <h3 class="center hightext">Canumay East National High School</h3>
+      <p class="center">
+        Junior High School<br>
+        2018-2022 <br>
+        G. Molina St., Brgy. Canumay East, Valenzuela City, Metro Manila, Philippines
+      </p>
+    </div>
+
+    <div class="educations">
+      <img src="pictures/elem.jpg" class="logo">
+      <h3 class="center hightext">Canumay East Elementary School</h3>
+      <p class="center">
+        Elementary Education<br>
+        2012-2018<br>
+        G. Molina St., Brgy. Canumay East, Valenzuela City, Metro Manila, Philippines
+      </p>
+    </div>
+
+  </div>
+
+  <div class="textcon">
+    <h1 class="hightext center">HOBBY</h1>
+    <p class="center education">I enjoy playing Mobile Legends, and
+      sometimes represent our barangay and school in competitions, which has helped
+      me develop leadership, teamwork, and strategic thinking skills. Through this hobby,
+      I have also strengthened problem-solving and analytical abilities.
+      I enjoy exploring creative projects in technology,
+      which allows me to apply my skills in practical and innovative ways.
+    </p>
+  </div>
+
+  <div class="hobby-container">
+    <div class="hobby-card">
+      <img src="pictures/ml1.jpg">
+      <p>Mobile Legends Course-Based Champion</p>
+    </div>
+    <div class="hobby-card">
+      <img src="pictures/ml2.jpg">
+      <p>Senior High School Mobile Legends Tournament Champion - Foundation day</p>
+    </div>
+    <div class="hobby-card">
+      <img src="pictures/ml3.jpg">
+      <p>Represented our barangay in Mobile Legends tournaments</p>
+    </div>
+  </div>
+
+  <footer>
+    © 2026 John Paul N. Valenzuela Portfolio
+  </footer>
+
+  <script>
+    const burger = document.getElementById('burger');
+    const navLinks = document.getElementById('nav-links');
+
+    burger.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      burger.classList.toggle('active', isOpen);
+      burger.setAttribute('aria-expanded', isOpen);
+    });
+
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        burger.classList.remove('active');
+        burger.setAttribute('aria-expanded', false);
+      });
+    });
+  </script>
+
+</body>
+</html>

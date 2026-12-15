@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html class="home-page">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    html.home-page {
+      scroll-padding-top: 85px;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      html.home-page { scroll-behavior: smooth; }
+    }
+
+    .nav-links a[aria-current="location"] {
+      color: #7ee8e3;
+      background: rgba(89, 150, 146, 0.25);
+    }
+  </style>
+  <title>Home</title>
+  <link rel="icon" type="image/png" sizes="16x16" href="pictures/favicon.jpg">
+</head>
+
+<body>
+
+  <header class="header">
+    <nav>
+      <!-- Hamburger Button (mobile only) -->
+      <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#home" data-section="home">Home</a>
+        <a href="about.html" data-section="about">About</a>
+        <a href="skills.html" data-section="skills">Skills</a>
+        <a href="projects.html" data-section="projects">Projects</a>
+        <a href="contact.html" data-section="contact">Contact</a>
+        <a href="files/CV.pdf" download class="cv-btn">Download CV</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+  <section id="home">
+    <div class="intro">
+      <div class="introduction education">
+        <h1 class="hightext center">WELCOME</h1>
+        <p>Hello, im <span class="hightext">John Paul</span></p>
+        <p>A <span class="hightext">Bachelor of Science in Information Technology (BSIT) student</span>
+          with passion in learning and technology</p>
+        <p>Welcome to my personal portfolio! Here you can explore my projects,
+          skills and academic journey as I continue to develop my skills and abilities</p>
+      </div>
+      <div class="introduction">
+        <img src="pictures/pic.jpg" class="pic">
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    
+  <div class="textcon">
+    <h1 class="hightext center">ABOUT ME</h1>
+    <p class="center education">Hello! I'm John Paul N. Valenzuela, a 20-year-old second-year student with a strong interest in technology, coding, and creative problem-solving. I enjoy exploring new tools and projects that allow me to apply my skills in practical ways and continuously improve.
+      Outside of academics, I am a mobile gamer, which has helped me develop strategic thinking, teamwork, and analytical skills. I am also passionate about learning new technologies and digital creativity, always seeking opportunities to innovate and create.
+      I am motivated, adaptable, and eager to take on challenges that help me grow both personally and professionally. My goal is to contribute to meaningful projects and further develop my skills in the tech and digital fields.
+    </p>
+  </div>
+
+  <h1 class="hightext center">EDUCATION</h1>
+  <div class="textcons">
+
+    <div class="educations">
+      <img src="pictures/plv.jpg" class="logo">
+      <h3 class="center hightext">Pamantasan ng Lungsod ng Valenzuela</h3>
+      <p class="center">Bachelor of Science in Information Technology (BSIT)<br>
+        2024-Present <br>
+        (Currently 2nd Year College Student)
+      </p>
+    </div>
+
+    <div class="educations">
+      <img src="pictures/llc.jpg" class="logo">
+      <h3 class="center hightext">Lady of Lourdes Hospital and Colleges of Caybiga</h3>
+      <p class="center">
+        Science, Technology, Engineering, and Mathematics (STEM)<br>
+        2022-2024<br>
+        Caybiga, Valenzuela City, Metro Manila, Philippines
+      </p>
+    </div>
+
+    <div class="educations">
+      <img src="pictures/hs.jpg" class="logo">
+      <h3 class="center hightext">Canumay East National High School</h3>
+      <p class="center">
+        Junior High School<br>
+        2018-2022 <br>
+        G. Molina St., Brgy. Canumay East, Valenzuela City, Metro Manila, Philippines
+      </p>
+    </div>
+
+    <div class="educations">
+      <img src="pictures/elem.jpg" class="logo">
+      <h3 class="center hightext">Canumay East Elementary School</h3>
+      <p class="center">
+        Elementary Education<br>
+        2012-2018<br>
+        G. Molina St., Brgy. Canumay East, Valenzuela City, Metro Manila, Philippines
+      </p>
+    </div>
+
+  </div>
+
+  </section>
+
+  <section id="skills">
+      <div class="skill">
+
+    <h1 class="center hightext">My Skills</h1>
+    <h1 class="center hightext">Tools</h1>
+
+    <div class="skills">
+      <div class="skillname">
+        <h3>Figma</h3>
+        <img src="pictures/figma.jpg" class="picskill">
+        <p class="proficiency">Beginner — learning UI/UX</p>
+      </div>
+      <div class="skillname">
+        <h3>Photoshop</h3>
+        <img src="pictures/photoshop.jpg" class="picskill">
+        <p class="proficiency">Beginner — basic graphic editing</p>
+      </div>
+      <div class="skillname">
+        <h3>Microsoft</h3>
+        <img src="pictures/microsoft.jpg" class="picskill">
+        <p class="proficiency">Intermediate — comfortable with Office tools</p>
+      </div>
+      <div class="skillname">
+        <h3>Github</h3>
+        <img src="pictures/git.jpg" class="picskill">
+        <p class="proficiency">Intermediate — familiar with version control</p>
+      </div>
+      <div class="skillname">
+        <h3>Cisco</h3>
+        <img src="pictures/cisco.jpg" class="picskill">
+        <p class="proficiency">Intermediate — networking basics</p>
+      </div>
+    </div>
+
+    <h1 class="center hightext">Web Development</h1>
+    <div class="skills">
+      <div class="skillname">
+        <h3>HTML</h3>
+        <img src="pictures/html.jpg" class="picskill">
+        <p class="proficiency">Beginner — learning structure & markup</p>
+      </div>
+      <div class="skillname">
+        <h3>CSS</h3>
+        <img src="pictures/css.jpg" class="picskill">
+        <p class="proficiency">Beginner — learning styling & layout</p>
+      </div>
+    </div>
+
+    <h1 class="center hightext">Database</h1>
+    <div class="skills">
+      <div class="skillname">
+        <h3>SQL</h3>
+        <img src="pictures/database.jpg" class="picskill">
+        <p class="proficiency">Intermediate — learning queries & database management</p>
+      </div>
+    </div>
+
+    <h1 class="center hightext">Programming Language</h1>
+    <div class="skills">
+      <div class="skillname">
+        <h3>Java</h3>
+        <img src="pictures/java.jpg" class="picskill">
+        <p class="proficiency">Intermediate — learning object-oriented programming</p>
+      </div>
+    </div>
+
+  </div>
+  </section>
+
+  <section id="projects">
+      <section class="projects">
+
+    <h1 class="hightext center">My Projects</h1>
+
+    <div class="projects-container">
+
+      <div class="project-card">
+        <img src="pictures/proj1.png" alt="Project Image" class="projpic">
+        <h3>Student Management System</h3>
+        <p>A Java-based program for storing and managing student records using SQLite.</p>
+        <a href="https://github.com/JonarValencia/CC3Task3Student" class="proj">View Project</a>
+      </div>
+
+      <div class="project-card">
+        <img src="pictures/proj2.jpg" alt="Project Image" class="projpic">
+        <h3>Fitness App UI/UX Design</h3>
+        <p>A clean mobile wireframe that guides users of their workout and tracks their progress</p>
+        <a href="https://www.figma.com/design/vpba7cpFAHsmJyAljP3cwo/Eworkout?node-id=0-1&p=f&t=Vt9jM2hu5EeP4mvq-0" class="proj">View Project</a>
+      </div>
+
+      <div class="project-card">
+        <img src="pictures/proj3.png" alt="Project Image" class="projpic">
+        <h3>Library Management System</h3>
+        <p>A Java-based application for managing book records, borrowers, and transactions.</p>
+        <a href="https://github.com/JonarValencia/Library_System/blob/main/LibraryMain.java" class="proj">View Project</a>
+      </div>
+
+      <div class="project-card">
+        <img src="pictures/proj4.png" alt="Project Image" class="projpic">
+        <h3>Library Management System</h3>
+        <p>A C#-based application for managing book records, library members, and borrowing transactions.</p>
+        <a href="https://github.com/johnpaulvalen/BookTrack" class="proj">View Project</a>
+      </div>
+    </div>
+
+  </section>
+  </section>
+
+  <section id="contact">
+   <section class="contact">
+    <h1 class="center hightext">Contact Me</h1>
+    <p>If you would like to get in touch, feel free to contact me using the information below.</p>
+
+    <div class="contact-container">
+      <div class="contact-info">
+        <h3>Contact Information</h3>
+        <p><strong>Name:</strong> John Paul N. Valenzuela</p>
+        <p><strong>Email:</strong> Valenzuelajohnpaul6213@gmail.com</p>
+        <p><strong>Phone:</strong> +63 9XXXXXXXXX</p>
+        <p><strong>Location:</strong> Valenzuela City, Philippines</p>
+
+        <a href="https://web.facebook.com/john.valenzuela.3511">
+          <img src="pictures/facebook.jpg" alt="My Facebook" class="icons">
+        </a>
+
+        <a href="https://www.tiktok.com/@dyanpolz?_r=1&_t=ZS-94Z9Zb8jVO3">
+          <img src="pictures/tiktok.jpg" alt="My Tiktok" class="icons">
+        </a>
+
+        <a href="https://www.instagram.com/johnpaulv25?igsh=MTRwcm85OG9kZmM5Zg==">
+          <img src="pictures/instagram.jpg" alt="My Instagram" class="icons">
+        </a>
+
+        <a href="https://x.com/PsalmsbN">
+          <img src="pictures/x.jpg" alt="My X" class="icons">
+        </a>
+
+        <a href="mailto:Valenzuelajohnpaul6213@gmail.com">
+          <img src="pictures/email.jpg" alt="My Email" class="icons">
+        </a>
+      </div>
+    </div>
+  </section>
+  </section>
+</main>
+
+
+
+  <footer>
+    © 2026 John Paul N. Valenzuela Portfolio
+  </footer>
+
+  <script>
+    const burger = document.getElementById('burger');
+    const navLinks = document.getElementById('nav-links');
+
+    burger.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      burger.classList.toggle('active', isOpen);
+      burger.setAttribute('aria-expanded', isOpen);
+    });
+
+    // Close menu when a link is clicked
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        burger.classList.remove('active');
+        burger.setAttribute('aria-expanded', false);
+      });
+    });
+
+    const sectionLinks = [...navLinks.querySelectorAll('a[data-section]')];
+    const header = document.querySelector('.header');
+
+    function highlightSection(activeLink) {
+      for (const link of sectionLinks) {
+        if (link === activeLink) {
+          link.setAttribute('aria-current', 'location');
+        } else {
+          link.removeAttribute('aria-current');
+        }
+      }
+    }
+
+    function updateActiveLink() {
+      const scrollLine = header.getBoundingClientRect().bottom + 24;
+      let activeLink = sectionLinks[0];
+
+      for (const link of sectionLinks) {
+        const section = document.getElementById(link.dataset.section);
+        if (section && section.getBoundingClientRect().top <= scrollLine) {
+          activeLink = link;
+        }
+      }
+
+      if (window.scrollY > 0 && window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2) {
+        activeLink = sectionLinks[sectionLinks.length - 1];
+      }
+
+      highlightSection(activeLink);
+      const activeHash = '#' + activeLink.dataset.section;
+      if (window.location.hash !== activeHash) {
+        history.replaceState(history.state, '', activeHash);
+      }
+    }
+
+    window.addEventListener('scroll', updateActiveLink, { passive: true });
+    window.addEventListener('resize', updateActiveLink);
+    window.addEventListener('load', updateActiveLink, { once: true });
+    const initialLink = sectionLinks.find(link => window.location.hash === "#" + link.dataset.section);
+    highlightSection(initialLink || sectionLinks[0]);
+  </script>
+
+</body>
+</html>

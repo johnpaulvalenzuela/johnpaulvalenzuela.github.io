@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Skills</title>
+  <link rel="icon" type="image/png" sizes="16x16" href="pictures/favicon.jpg">
+</head>
+
+<body>
+
+  <header class="header">
+    <nav>
+      <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html" aria-current="page">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+        <a href="files/CV.pdf" download class="cv-btn">Download CV</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="skill">
+
+    <h1 class="center hightext">My Skills</h1>
+    <h1 class="center hightext">Tools</h1>
+
+<div class="skills">
+      <div class="skillname">
+        <h3>Figma</h3>
+        <img src="pictures/figma.jpg" class="picskill">
+        <p class="proficiency">Beginner — learning UI/UX</p>
+      </div>
+      <div class="skillname">
+        <h3>Photoshop</h3>
+        <img src="pictures/photoshop.jpg" class="picskill">
+        <p class="proficiency">Beginner — basic graphic editing</p>
+      </div>
+      <div class="skillname">
+        <h3>Microsoft</h3>
+        <img src="pictures/microsoft.jpg" class="picskill">
+        <p class="proficiency">Intermediate — comfortable with Office tools</p>
+      </div>
+      <div class="skillname">
+        <h3>Github</h3>
+        <img src="pictures/git.jpg" class="picskill">
+        <p class="proficiency">Intermediate — familiar with version control</p>
+      </div>
+      <div class="skillname">
+        <h3>Cisco</h3>
+        <img src="pictures/cisco.jpg" class="picskill">
+        <p class="proficiency">Intermediate — networking basics</p>
+      </div>
+    </div>
+
+    <h1 class="center hightext">Web Development</h1>
+<div class="skills">
+      <div class="skillname">
+        <h3>HTML</h3>
+        <img src="pictures/html.jpg" class="picskill">
+        <p class="proficiency">Beginner — learning structure & markup</p>
+      </div>
+      <div class="skillname">
+        <h3>CSS</h3>
+        <img src="pictures/css.jpg" class="picskill">
+        <p class="proficiency">Beginner — learning styling & layout</p>
+      </div>
+    </div>
+
+    <h1 class="center hightext">Database</h1>
+<div class="skills">
+      <div class="skillname">
+        <h3>SQL</h3>
+        <img src="pictures/database.jpg" class="picskill">
+        <p class="proficiency">Intermediate — learning queries & database management</p>
+      </div>
+    </div>
+
+    <h1 class="center hightext">Programming Language</h1>
+<div class="skills">
+      <div class="skillname">
+        <h3>Java</h3>
+        <img src="pictures/java.jpg" class="picskill">
+        <p class="proficiency">Intermediate — learning object-oriented programming</p>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    © 2026 John Paul N. Valenzuela Portfolio
+  </footer>
+
+  <script>
+    const burger = document.getElementById('burger');
+    const navLinks = document.getElementById('nav-links');
+
+    burger.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      burger.classList.toggle('active', isOpen);
+      burger.setAttribute('aria-expanded', isOpen);
+    });
+
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        burger.classList.remove('active');
+        burger.setAttribute('aria-expanded', false);
+      });
+    });
+  </script>
+
+</body>
+</html>
